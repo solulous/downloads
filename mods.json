@@ -127,13 +127,13 @@
     "filesBytes": 1095121
   },
   "snow": {
-    "version": "1.0.6",
+    "version": "1.0.7",
     "title": "Super Snow",
-    "setup": "https://github.com/solulous/downloads/releases/download/snow-v1.0.6/SuperSnowSetup.exe",
-    "setupSha256": "7076dc1fb9d036054591ab17c0fda3382c6fed3311fde8cc78341e3edf552cf3",
-    "setupBytes": 40930304,
-    "published": "2026-11-28T17:48:01Z",
-    "tag": "snow-v1.0.6"
+    "setup": "https://github.com/solulous/downloads/releases/download/snow-v1.0.7/SuperSnowSetup.exe",
+    "setupSha256": "d0da1a9522d3497d56ba2fd0aa8c5201f2ad3646c9c26bbe903cc542e22f557d",
+    "setupBytes": 40934912,
+    "published": "2026-11-28T20:04:25Z",
+    "tag": "snow-v1.0.7"
   },
   "strimmer": {
     "version": "1.0.11",
