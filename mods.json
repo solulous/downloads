@@ -136,13 +136,13 @@
     "tag": "snow-v1.0.5"
   },
   "strimmer": {
-    "version": "1.0.9",
+    "version": "1.0.10",
     "title": "Super Strimmer",
-    "setup": "https://github.com/solulous/downloads/releases/download/strimmer-v1.0.9/SuperStrimmerSetup.exe",
-    "setupSha256": "2d6ac9b0236972cfe2909b52a5262a14f46f95a7b4718ef7befdbc15664241c7",
-    "setupBytes": 40911872,
-    "published": "2026-11-25T21:28:54Z",
-    "tag": "strimmer-v1.0.9"
+    "setup": "https://github.com/solulous/downloads/releases/download/strimmer-v1.0.10/SuperStrimmerSetup.exe",
+    "setupSha256": "dbc873a6bc0549ca897206253d596c5eaaa4846102e98a06b736a297af6464cb",
+    "setupBytes": 40804352,
+    "published": "2026-11-28T17:35:12Z",
+    "tag": "strimmer-v1.0.10"
   },
   "supertok": {
     "version": "1.2.9",
