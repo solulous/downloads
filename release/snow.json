@@ -1,0 +1,8 @@
+{
+    "version":  "1.0.5",
+    "title":  "Super Snow",
+    "setup":  "SuperSnowSetup.exe",
+    "setupSha256":  "92a060fdd24910d8e6ddaa5b28c492a75a516083fa059c23589254990d74b380",
+    "setupBytes":  40930816,
+    "published":  "2026-11-28T16:37:08Z"
+}
