@@ -85,6 +85,15 @@
     "filesSha256": "fc1791675938dff55d742c3674375af684c2bc719542c199e39f4a04193e8b00",
     "filesBytes": 47600741
   },
+  "nails": {
+    "version": "1.0.1",
+    "title": "Super Nails",
+    "setup": "https://github.com/solulous/downloads/releases/download/nails-v1.0.1/SuperNailsSetup.exe",
+    "setupSha256": "a93df10bb38fc15042d831546c09cf39d538c09d03dd8c8f5a0136de57f5971f",
+    "setupBytes": 40746496,
+    "published": "2026-11-29T00:39:58Z",
+    "tag": "nails-v1.0.1"
+  },
   "playrooms": {
     "version": "1.0.11",
     "dll": "https://github.com/solulous/downloads/releases/download/playrooms-v1.0.11/PlayroomsSuperMod.dll",
