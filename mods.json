@@ -59,13 +59,13 @@
     "filesBytes": 791888
   },
   "launcher": {
-    "version": "1.0.4",
+    "version": "1.0.5",
     "title": "SuperPass Launcher",
-    "setup": "https://github.com/solulous/downloads/releases/download/launcher-v1.0.4/SuperPassLauncherSetup.exe",
-    "setupSha256": "ea9e74d4fc1d6940e98cdb6400f21872c5bc1ee16313dd0f68ad46fdf4c3319b",
-    "setupBytes": 1401856,
-    "tag": "launcher-v1.0.4",
-    "published": "2026-11-08T20:16:36.343Z"
+    "setup": "https://github.com/solulous/downloads/releases/download/launcher-v1.0.5/SuperPassLauncherSetup.exe",
+    "setupSha256": "de5f46038ec87f29d693ddc17709ac8726006df8d9dec89aa88f240175accb76",
+    "setupBytes": 1412096,
+    "tag": "launcher-v1.0.5",
+    "published": "2026-12-01T17:01:38.847Z"
   },
   "moon": {
     "version": "1.0.18",
