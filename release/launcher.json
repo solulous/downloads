@@ -1,0 +1,7 @@
+{
+  "version": "1.0.5",
+  "title": "SuperPass Launcher",
+  "setup": "SuperPassLauncherSetup.exe",
+  "setupSha256": "de5f46038ec87f29d693ddc17709ac8726006df8d9dec89aa88f240175accb76",
+  "setupBytes": 1412096
+}
