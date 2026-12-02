@@ -28,13 +28,13 @@
     "filesBytes": 952994
   },
   "dropper": {
-    "version": "1.0.7",
+    "version": "1.0.8",
     "title": "Super Dropper",
-    "setup": "https://github.com/solulous/downloads/releases/download/dropper-v1.0.7/SuperDropperSetup.exe",
-    "setupSha256": "4153b888903899e2bf988af799703ce2aac780f24ff673c4d420ff1bae9c5b55",
-    "setupBytes": 40109568,
-    "published": "2026-11-25T18:28:31Z",
-    "tag": "dropper-v1.0.7"
+    "setup": "https://github.com/solulous/downloads/releases/download/dropper-v1.0.8/SuperDropperSetup.exe",
+    "setupSha256": "44b79a42b1701fbf63007abb97043506e0d9fe67f922f81527c779c7dadc493e",
+    "setupBytes": 40136704,
+    "published": "2026-12-02T23:48:03Z",
+    "tag": "dropper-v1.0.8"
   },
   "dttw": {
     "version": "1.0.9",
