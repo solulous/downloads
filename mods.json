@@ -58,6 +58,15 @@
     "filesSha256": "0aa4529253d75f7bd1231bbc3384c699db11781e50aafe5c9eb8f8ab0804e2fc",
     "filesBytes": 791888
   },
+  "hoover": {
+    "version": "1.0.7",
+    "title": "Super Hoover",
+    "setup": "https://github.com/solulous/downloads/releases/download/hoover-v1.0.7/SuperHooverSetup.exe",
+    "setupSha256": "9c3a18c8054f9693e67b0f3b4f38779dcf0ff66bba38492a75777d8c2f7267ef",
+    "setupBytes": 40865280,
+    "published": "2026-12-02T01:23:25Z",
+    "tag": "hoover-v1.0.7"
+  },
   "launcher": {
     "version": "1.0.5",
     "title": "SuperPass Launcher",
