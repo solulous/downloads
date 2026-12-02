@@ -59,13 +59,13 @@
     "filesBytes": 791888
   },
   "hoover": {
-    "version": "1.0.9",
+    "version": "1.0.10",
     "title": "Super Hoover",
-    "setup": "https://github.com/solulous/downloads/releases/download/hoover-v1.0.9/SuperHooverSetup.exe",
-    "setupSha256": "0ec7ecdaabcf59f73d1e80ae7709e98a5eb26b92204ff637be792734409b2fe0",
-    "setupBytes": 40890880,
-    "published": "2026-12-02T21:01:11Z",
-    "tag": "hoover-v1.0.9"
+    "setup": "https://github.com/solulous/downloads/releases/download/hoover-v1.0.10/SuperHooverSetup.exe",
+    "setupSha256": "4febe1b93e0026bfd3d5586e80bddfda341259a70dc8f6d7719dc6e67e02269c",
+    "setupBytes": 40894464,
+    "published": "2026-12-02T21:39:45Z",
+    "tag": "hoover-v1.0.10"
   },
   "launcher": {
     "version": "1.0.5",
