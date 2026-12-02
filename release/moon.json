@@ -1,0 +1,14 @@
+{
+  "version": "1.0.19",
+  "dll": "/downloads/MoonSweepersSuperMod.dll",
+  "sha256": "fd578678d3cb2095ac3fec4a0caff50e223575d6a7be7ecba7165b34d2b9fefc",
+  "setup": "/downloads/MoonSweepersSuperModSetup.exe",
+  "setupSha256": "498f492ea710951fb86f5abf3f983e7daca65dc437b14d6083b73e703fc62e83",
+  "setupBytes": 47708672,
+  "interop": "MoonSweepersSuperMod-interop.zip",
+  "interopSha256": "922f87cf29549b5834d6c5c6b2c803c6fef1442db66f6bd04835cb9aa7a46e83",
+  "interopBytes": 12878909,
+  "gameBuild": "eadfbfb10e45bd4d65fde39da5e45fa19c2a1453ebc9a0a4511088cf67bc1bf2",
+  "title": "Moon Sweepers Super Mod",
+  "published": "2026-12-02T19:13:05Z"
+}
