@@ -1,0 +1,8 @@
+{
+    "version":  "1.0.1",
+    "title":  "Drink The Sea",
+    "setup":  "DrinkTheSeaSetup.exe",
+    "setupSha256":  "f0185247b0375e103970024018857e7a1fabeafa3209f35501ab1b3a924ec8b2",
+    "setupBytes":  40588800,
+    "published":  "2026-12-02T20:47:26Z"
+}
