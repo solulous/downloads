@@ -144,6 +144,15 @@
     "filesSha256": "68d5db3a8e53103d2ffab0fe914ed3214ee3c1509ef21870b3a0149d20380101",
     "filesBytes": 1095121
   },
+  "sea": {
+    "version": "1.0.0",
+    "title": "Drink The Sea",
+    "setup": "https://github.com/solulous/downloads/releases/download/sea-v1.0.0/DrinkTheSeaSetup.exe",
+    "setupSha256": "fe6817c2fa04d1024f558af52e0a749676da350d2836648434e838efa80f2c24",
+    "setupBytes": 40583680,
+    "published": "2026-12-02T19:15:39Z",
+    "tag": "sea-v1.0.0"
+  },
   "snow": {
     "version": "1.0.7",
     "title": "Super Snow",
