@@ -1,0 +1,8 @@
+{
+    "version":  "1.0.10",
+    "title":  "Don\u0027t Touch The Water",
+    "setup":  "DontTouchTheWaterSetup.exe",
+    "setupSha256":  "e166474553affe8a6c6a2958e17421b2c991d743d551d8b547d701538a334667",
+    "setupBytes":  40089600,
+    "published":  "2026-12-03T00:10:29Z"
+}
