@@ -1,0 +1,8 @@
+{
+    "version":  "1.0.1",
+    "title":  "Clean the Train",
+    "setup":  "CleanTheTrainSetup.exe",
+    "setupSha256":  "fd4dacbcab2ae08e8886bfa7241774c3339ffabb6522d7ee6c396f97da302922",
+    "setupBytes":  40699904,
+    "published":  "2026-12-05T00:10:33Z"
+}
