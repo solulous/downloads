@@ -184,12 +184,12 @@
     "published": "2026-10-29T15:17:26.525Z"
   },
   "train": {
-    "version": "1.0.2",
+    "version": "1.0.3",
     "title": "Clean the Train",
-    "setup": "https://github.com/solulous/downloads/releases/download/train-v1.0.2/CleanTheTrainSetup.exe",
-    "setupSha256": "b9ddb23feee19ff66d642587e0e919f5d0b4e498d548c841cb066ec2ecb85bf2",
-    "setupBytes": 40700416,
-    "published": "2026-12-05T02:44:33Z",
-    "tag": "train-v1.0.2"
+    "setup": "https://github.com/solulous/downloads/releases/download/train-v1.0.3/CleanTheTrainSetup.exe",
+    "setupSha256": "794600c1d7f266076d424e712275e98edf4be7635caca836e16068e81b793be8",
+    "setupBytes": 40707584,
+    "published": "2026-12-07T19:15:11Z",
+    "tag": "train-v1.0.3"
   }
 }
