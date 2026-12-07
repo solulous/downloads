@@ -1,0 +1,8 @@
+{
+    "version":  "1.0.11",
+    "title":  "Super Hoover",
+    "setup":  "SuperHooverSetup.exe",
+    "setupSha256":  "37bc7ed4253f82c1396a42b2bc7d55e971112a30427349a5c47272cb7d69e27a",
+    "setupBytes":  40926720,
+    "published":  "2026-12-07T19:18:00Z"
+}
