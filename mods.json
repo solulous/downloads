@@ -154,13 +154,13 @@
     "tag": "sea-v1.0.2"
   },
   "snow": {
-    "version": "1.0.8",
+    "version": "1.0.9",
     "title": "Super Snow",
-    "setup": "https://github.com/solulous/downloads/releases/download/snow-v1.0.8/SuperSnowSetup.exe",
-    "setupSha256": "f92a3261d69d1ceb080e5158ddf8b991cc0f7bc66dcbd0ede6d2b058908015f4",
-    "setupBytes": 41145344,
-    "published": "2026-12-02T22:59:42Z",
-    "tag": "snow-v1.0.8"
+    "setup": "https://github.com/solulous/downloads/releases/download/snow-v1.0.9/SuperSnowSetup.exe",
+    "setupSha256": "16e91731252aada6e5a9b3e38c9373b37ef17f6ec952e5e75f959604ffd638c6",
+    "setupBytes": 41204224,
+    "published": "2026-12-07T19:01:35Z",
+    "tag": "snow-v1.0.9"
   },
   "strimmer": {
     "version": "1.0.12",
