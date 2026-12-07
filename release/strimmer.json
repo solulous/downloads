@@ -1,0 +1,8 @@
+{
+    "version":  "1.0.15",
+    "title":  "Super Strimmer",
+    "setup":  "SuperStrimmerInstall.exe",
+    "setupSha256":  "655407c9d65a7af1df62c3f0f4d641a9af69f1976b85dbda35b2889e4f30c11b",
+    "setupBytes":  41038848,
+    "published":  "2026-12-07T22:51:41Z"
+}
