@@ -145,13 +145,13 @@
     "filesBytes": 1095121
   },
   "sea": {
-    "version": "1.0.5",
+    "version": "1.0.6",
     "title": "Drink The Sea",
-    "setup": "https://github.com/solulous/downloads/releases/download/sea-v1.0.5/DrinkTheSeaSetup.exe",
-    "setupSha256": "e21a1f57cfe3a5a9c12459f2e807cd1802b3f94b245ee83d85a27f9d1c0cc097",
-    "setupBytes": 40623616,
-    "published": "2026-12-08T04:05:00Z",
-    "tag": "sea-v1.0.5"
+    "setup": "https://github.com/solulous/downloads/releases/download/sea-v1.0.6/DrinkTheSeaInstall.exe",
+    "setupSha256": "bfb267223579f2e7a7a5bd9a8f7915dc3bfb623b2061afc29841824d97cc15a5",
+    "setupBytes": 40657408,
+    "published": "2026-12-08T12:59:27Z",
+    "tag": "sea-v1.0.6"
   },
   "snow": {
     "version": "1.0.11",
