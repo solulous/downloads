@@ -1,0 +1,8 @@
+{
+    "version":  "1.0.4",
+    "title":  "Drain That Pool",
+    "setup":  "DrainThatPoolSetup.exe",
+    "setupSha256":  "b485d9dbb55ef995aaa56a782f9d88b4cede602055e156684932ab4315cbea98",
+    "setupBytes":  41036288,
+    "published":  "2026-12-08T03:50:56Z"
+}
