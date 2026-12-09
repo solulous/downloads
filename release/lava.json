@@ -1,0 +1,8 @@
+{
+    "version":  "1.0.1",
+    "title":  "Super Lava",
+    "setup":  "SuperLavaInstall.exe",
+    "setupSha256":  "ccab7cddbd4c287c04c026d5033df61a2cac04e547e789b112d1a0d8d48bc7de",
+    "setupBytes":  40613888,
+    "published":  "2026-12-09T17:54:42Z"
+}
