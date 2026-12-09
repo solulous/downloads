@@ -67,6 +67,15 @@
     "published": "2026-12-08T04:17:52Z",
     "tag": "hoover-v1.0.15"
   },
+  "icerink": {
+    "version": "1.0.0",
+    "title": "Super Ice Rink",
+    "setup": "https://github.com/solulous/downloads/releases/download/icerink-v1.0.0/SuperIceRinkSetup.exe",
+    "setupSha256": "e78c0eb911565233835bd01b567f27626bb9bd977492eec3aabbc52a16e779ba",
+    "setupBytes": 41675264,
+    "published": "2026-12-09T16:28:14Z",
+    "tag": "icerink-v1.0.0"
+  },
   "launcher": {
     "version": "1.0.5",
     "title": "SuperPass Launcher",
