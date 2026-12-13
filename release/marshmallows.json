@@ -1,0 +1,8 @@
+{
+    "version":  "1.0.0",
+    "title":  "Super Marshmallows",
+    "setup":  "SuperMarshmallowsSetup.exe",
+    "setupSha256":  "c9d084a05af20bf00c0bd8671173dd9c9c06a695ec15553c528909bf3c9fe8b0",
+    "setupBytes":  41692160,
+    "published":  "2026-12-13T21:09:46Z"
+}
