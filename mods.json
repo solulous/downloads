@@ -1,4 +1,13 @@
 {
+  "bubblewrap": {
+    "version": "1.0.0",
+    "title": "Super Bubble Wrap",
+    "setup": "https://github.com/solulous/downloads/releases/download/bubblewrap-v1.0.0/SuperBubbleWrapSetup.exe",
+    "setupSha256": "b9fa14892128cf44c78f5f0bc251236d67712bd37797171bb4fed50d9702f101",
+    "setupBytes": 41597952,
+    "published": "2026-12-16T01:50:56Z",
+    "tag": "bubblewrap-v1.0.0"
+  },
   "clustertruck": {
     "version": "1.0.4",
     "dll": "https://github.com/solulous/downloads/releases/download/clustertruck-v1.0.4/ClusterTruckSuperMod.dll",
