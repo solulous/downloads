@@ -86,13 +86,13 @@
     "tag": "icerink-v1.0.1"
   },
   "launcher": {
-    "version": "1.0.5",
+    "version": "1.0.6",
     "title": "SuperPass Launcher",
-    "setup": "https://github.com/solulous/downloads/releases/download/launcher-v1.0.5/SuperPassLauncherSetup.exe",
-    "setupSha256": "de5f46038ec87f29d693ddc17709ac8726006df8d9dec89aa88f240175accb76",
-    "setupBytes": 1412096,
-    "tag": "launcher-v1.0.5",
-    "published": "2026-12-01T17:01:38.847Z"
+    "setup": "https://github.com/solulous/downloads/releases/download/launcher-v1.0.6/SuperPassLauncherSetup.exe",
+    "setupSha256": "ed26e9febe352f373f5b15ac21e9d1dbcc9ca52504a5a6add88a22cac4bef9c6",
+    "setupBytes": 1425920,
+    "tag": "launcher-v1.0.6",
+    "published": "2026-12-16T17:16:14.756Z"
   },
   "lava": {
     "version": "1.0.1",
