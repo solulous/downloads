@@ -1,0 +1,8 @@
+{
+    "version":  "1.0.1",
+    "title":  "Bomb Runner",
+    "setup":  "BombRunnerSetup.exe",
+    "setupSha256":  "ccdff58938102a1a467b1fc27419da696e0355d8957c5c48997274ccf0a3e3b3",
+    "setupBytes":  39844352,
+    "published":  "2026-12-17T18:46:01Z"
+}
