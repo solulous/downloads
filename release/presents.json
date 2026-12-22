@@ -1,0 +1,8 @@
+{
+    "version":  "1.0.2",
+    "title":  "Super Presents",
+    "setup":  "SuperPresentsInstall.exe",
+    "setupSha256":  "a10414c8a63c476f21e13b992a9dd972031c9a9b39ef4ed52b504b6571cf4ad8",
+    "setupBytes":  40823808,
+    "published":  "2026-12-22T05:26:03Z"
+}
