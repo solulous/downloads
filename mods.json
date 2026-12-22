@@ -86,13 +86,13 @@
     "tag": "hoover-v1.0.17"
   },
   "icerink": {
-    "version": "1.0.1",
+    "version": "1.0.2",
     "title": "Super Ice Rink",
-    "setup": "https://github.com/solulous/downloads/releases/download/icerink-v1.0.1/SuperIceRinkSetup.exe",
-    "setupSha256": "cbab820028b4001bb326b28f82dad246c7198e88a367d6a432cd6b70b46ab925",
-    "setupBytes": 41675776,
-    "published": "2026-12-09T17:48:33Z",
-    "tag": "icerink-v1.0.1"
+    "setup": "https://github.com/solulous/downloads/releases/download/icerink-v1.0.2/SuperIceRinkSetup.exe",
+    "setupSha256": "82b5a9eae03cbd041107c3f79181daf4624c7eccf3a8f8aeaaf79bd43072128a",
+    "setupBytes": 41828864,
+    "published": "2026-12-22T05:19:08Z",
+    "tag": "icerink-v1.0.2"
   },
   "launcher": {
     "version": "1.0.6",
