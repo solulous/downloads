@@ -140,13 +140,13 @@
     "filesBytes": 47639191
   },
   "nails": {
-    "version": "1.0.6",
+    "version": "1.0.7",
     "title": "Super Nails",
-    "setup": "https://github.com/solulous/downloads/releases/download/nails-v1.0.6/SuperNailsInstall.exe",
-    "setupSha256": "7220c05c21eeebce69d9f338e4a4f45dde176af6185670d37037eb39821cf48d",
-    "setupBytes": 41030656,
-    "published": "2026-12-08T13:24:31Z",
-    "tag": "nails-v1.0.6"
+    "setup": "https://github.com/solulous/downloads/releases/download/nails-v1.0.7/SuperNailsInstall.exe",
+    "setupSha256": "ae13f55ef395e2d8cb0fe329c17578e496498690da6f0237efdc1e02e6998c15",
+    "setupBytes": 41178624,
+    "published": "2026-12-22T06:06:15Z",
+    "tag": "nails-v1.0.7"
   },
   "playrooms": {
     "version": "1.0.17",
