@@ -1,12 +1,12 @@
 {
   "bombrunner": {
-    "version": "1.0.2",
+    "version": "1.0.3",
     "title": "Bomb Runner",
-    "setup": "https://github.com/solulous/downloads/releases/download/bombrunner-v1.0.2/BombRunnerSetup.exe",
-    "setupSha256": "597d949f1e5bccf033cb0d8b7700f943e72a997cf5333e167da01c76fe276b99",
-    "setupBytes": 40013824,
-    "published": "2026-12-22T05:39:43Z",
-    "tag": "bombrunner-v1.0.2"
+    "setup": "https://github.com/solulous/downloads/releases/download/bombrunner-v1.0.3/BombRunnerSetup.exe",
+    "setupSha256": "36b0dad1a73663b37109280725d04f479a8c6704b5d3dc68cb7752ac245f0c30",
+    "setupBytes": 40016384,
+    "published": "2026-12-22T17:32:44Z",
+    "tag": "bombrunner-v1.0.3"
   },
   "bubblewrap": {
     "version": "1.0.1",
