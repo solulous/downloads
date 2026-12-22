@@ -176,13 +176,13 @@
     "tag": "pool-v1.0.4"
   },
   "presents": {
-    "version": "1.0.1",
+    "version": "1.0.2",
     "title": "Super Presents",
-    "setup": "https://github.com/solulous/downloads/releases/download/presents-v1.0.1/SuperPresentsInstall.exe",
-    "setupSha256": "cffa0a7bffd50eb6e17ba99aa46b35a0c46af700d17af438cd2e1819d04092cd",
-    "setupBytes": 40688640,
-    "published": "2026-12-14T19:57:32Z",
-    "tag": "presents-v1.0.1"
+    "setup": "https://github.com/solulous/downloads/releases/download/presents-v1.0.2/SuperPresentsInstall.exe",
+    "setupSha256": "a10414c8a63c476f21e13b992a9dd972031c9a9b39ef4ed52b504b6571cf4ad8",
+    "setupBytes": 40823808,
+    "published": "2026-12-22T05:26:03Z",
+    "tag": "presents-v1.0.2"
   },
   "sausage": {
     "version": "1.0.3",
