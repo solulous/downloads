@@ -9,13 +9,13 @@
     "tag": "bombrunner-v1.0.2"
   },
   "bubblewrap": {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "title": "Super Bubble Wrap",
-    "setup": "https://github.com/solulous/downloads/releases/download/bubblewrap-v1.0.0/SuperBubbleWrapSetup.exe",
-    "setupSha256": "b9fa14892128cf44c78f5f0bc251236d67712bd37797171bb4fed50d9702f101",
-    "setupBytes": 41597952,
-    "published": "2026-12-16T01:50:56Z",
-    "tag": "bubblewrap-v1.0.0"
+    "setup": "https://github.com/solulous/downloads/releases/download/bubblewrap-v1.0.1/SuperBubbleWrapSetup.exe",
+    "setupSha256": "cd79f60f5f7c37c2ef76b0c55aba7f7075c5ec0227029a874eeea12beeb1c56c",
+    "setupBytes": 41744896,
+    "published": "2026-12-22T05:44:33Z",
+    "tag": "bubblewrap-v1.0.1"
   },
   "clustertruck": {
     "version": "1.0.4",
