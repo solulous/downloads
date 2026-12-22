@@ -1,0 +1,8 @@
+{
+    "version":  "1.0.7",
+    "title":  "Super Nails",
+    "setup":  "SuperNailsInstall.exe",
+    "setupSha256":  "ae13f55ef395e2d8cb0fe329c17578e496498690da6f0237efdc1e02e6998c15",
+    "setupBytes":  41178624,
+    "published":  "2026-12-22T06:06:15Z"
+}
