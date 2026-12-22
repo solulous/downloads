@@ -1,0 +1,8 @@
+{
+    "version":  "1.0.1",
+    "title":  "Super Bubble Wrap",
+    "setup":  "SuperBubbleWrapSetup.exe",
+    "setupSha256":  "cd79f60f5f7c37c2ef76b0c55aba7f7075c5ec0227029a874eeea12beeb1c56c",
+    "setupBytes":  41744896,
+    "published":  "2026-12-22T05:44:33Z"
+}
