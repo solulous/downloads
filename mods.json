@@ -104,13 +104,13 @@
     "published": "2026-12-16T17:16:14.756Z"
   },
   "lava": {
-    "version": "1.0.2",
+    "version": "1.0.3",
     "title": "Super Lava",
-    "setup": "https://github.com/solulous/downloads/releases/download/lava-v1.0.2/SuperLavaInstall.exe",
-    "setupSha256": "ed52c036cb59913ff6cddac7d3f0027460d59507f04b07a5d04fe3c00c15bc55",
-    "setupBytes": 40766464,
-    "published": "2026-12-22T06:11:05Z",
-    "tag": "lava-v1.0.2"
+    "setup": "https://github.com/solulous/downloads/releases/download/lava-v1.0.3/SuperLavaInstall.exe",
+    "setupSha256": "b02f46f94ef88146fa50ba42bfbe48a457c33497c3d6d4d6d97de52461082a4b",
+    "setupBytes": 40768512,
+    "published": "2026-12-22T17:57:31Z",
+    "tag": "lava-v1.0.3"
   },
   "marshmallows": {
     "version": "1.0.2",
