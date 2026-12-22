@@ -1,0 +1,14 @@
+{
+    "version":  "1.0.18",
+    "dll":  "/downloads/PlayroomsSuperMod.dll",
+    "sha256":  "32155ea8b0c2e9b8d6d96d2e937749e607dd3e50fc498e7bf4faa761a1236c41",
+    "setup":  "/downloads/PlayroomsSuperModSetup.exe",
+    "setupSha256":  "f77183cd98b2135fee7ea5c52888fb4b032acc33a01e791e0871cd499ba99176",
+    "setupBytes":  57546240,
+    "interop":  "PlayroomsSuperMod-interop.zip",
+    "interopSha256":  "d18e30da363fb12311feeb842ad75daf2eb1dedd8b0c6fd4282cf761bf53a3f2",
+    "interopBytes":  22655815,
+    "gameBuild":  "66ca71acb5c7f8f907b2ac2560e754e9c90471eaccef91619373d7e37f56a391",
+    "title":  "Playrooms Super Mod",
+    "published":  "2026-12-22T18:44:15Z"
+}
