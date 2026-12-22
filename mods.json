@@ -113,13 +113,13 @@
     "tag": "lava-v1.0.1"
   },
   "marshmallows": {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "title": "Super Marshmallows",
-    "setup": "https://github.com/solulous/downloads/releases/download/marshmallows-v1.0.0/SuperMarshmallowsSetup.exe",
-    "setupSha256": "c9d084a05af20bf00c0bd8671173dd9c9c06a695ec15553c528909bf3c9fe8b0",
-    "setupBytes": 41692160,
-    "published": "2026-12-13T21:09:46Z",
-    "tag": "marshmallows-v1.0.0"
+    "setup": "https://github.com/solulous/downloads/releases/download/marshmallows-v1.0.1/SuperMarshmallowsSetup.exe",
+    "setupSha256": "e7586de0c0c0fcfe05c5f4df9eb00b2570b5f30bba25751685c5a08d551fe8e3",
+    "setupBytes": 41836544,
+    "published": "2026-12-22T05:34:11Z",
+    "tag": "marshmallows-v1.0.1"
   },
   "moon": {
     "version": "1.0.19",
