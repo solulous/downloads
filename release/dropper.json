@@ -1,0 +1,8 @@
+{
+    "version":  "1.0.9",
+    "title":  "Super Dropper",
+    "setup":  "SuperDropperSetup.exe",
+    "setupSha256":  "23f77983ea5f4d8d918663230e03fcb5804196f58e56465551e4440deb5db952",
+    "setupBytes":  40329216,
+    "published":  "2026-12-22T06:25:46Z"
+}
