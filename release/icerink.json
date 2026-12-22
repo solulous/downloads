@@ -1,0 +1,8 @@
+{
+    "version":  "1.0.2",
+    "title":  "Super Ice Rink",
+    "setup":  "SuperIceRinkSetup.exe",
+    "setupSha256":  "82b5a9eae03cbd041107c3f79181daf4624c7eccf3a8f8aeaaf79bd43072128a",
+    "setupBytes":  41828864,
+    "published":  "2026-12-22T05:19:08Z"
+}
