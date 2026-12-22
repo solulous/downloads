@@ -167,13 +167,13 @@
     "filesBytes": 57433670
   },
   "pool": {
-    "version": "1.0.5",
+    "version": "1.0.6",
     "title": "Drain That Pool",
-    "setup": "https://github.com/solulous/downloads/releases/download/pool-v1.0.5/DrainThatPoolSetup.exe",
-    "setupSha256": "34076c16e026f50d1f9f076c4a9ff2a90aea3b072873d731190c06671054d14d",
-    "setupBytes": 41214464,
-    "published": "2026-12-22T06:01:19Z",
-    "tag": "pool-v1.0.5"
+    "setup": "https://github.com/solulous/downloads/releases/download/pool-v1.0.6/DrainThatPoolSetup.exe",
+    "setupSha256": "5e7779d69934a267bfb49da9614a3ce5f841f3315c4eae344b4da4ad221a9df0",
+    "setupBytes": 41217024,
+    "published": "2026-12-22T17:15:51Z",
+    "tag": "pool-v1.0.6"
   },
   "presents": {
     "version": "1.0.2",
